@@ -7,7 +7,7 @@ nimcache/
 *.exe
 stratagrid
 stratagrid-*
-test_*
+build/test_*
 
 # Local state & logs
 *.log
