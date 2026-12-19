@@ -1,0 +1,22 @@
+# Build artifacts & compiled binaries
+bin/
+build/
+dist/
+nimcache/
+*.o
+*.exe
+stratagrid
+stratagrid-*
+test_*
+
+# Local state & logs
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# IDE / editors
+.vscode/
+.idea/
+*.swp
+*~

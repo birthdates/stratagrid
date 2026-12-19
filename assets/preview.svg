@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="776" height="482" viewBox="0 0 776 482">
+<rect width="776" height="482" rx="10" fill="#0b0f16"/>
+<rect x="0" y="0" width="776" height="28" rx="10" fill="#111721"/>
+<circle cx="18" cy="14" r="5" fill="#f26464"/>
+<circle cx="34" cy="14" r="5" fill="#f5c258"/>
+<circle cx="50" cy="14" r="5" fill="#5cd692"/>
+<text x="388" y="18" fill="#76869c" font-family="monospace" font-size="12" text-anchor="middle">stratagrid — live procedural telemetry observatory</text>
+<text x="20" y="60" fill="#58c4dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve"> STRATAGRID | [1:Strata]  2:Processes   3:Lab   4:Presets  | strata-demo | Obsidian Strata </text>
+<text x="20" y="78" fill="#9c80f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve"> TOPOLOGY [terrain]  seed=strata-alpine-01  oct=5  warp=1.35                                </text>
+<text x="20" y="96" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-:::::--------::::::::--:--------------=+++=++=+==========---============:::::::::---=======</text>
+<text x="20" y="114" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">:::::::::-----:::::::::::--------=-----=++++++++===++======----==========::::::.::--=======-</text>
+<text x="20" y="132" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">:::::::------:::::::::::::------=====-=+++=++++++++++++++===------======-:::::::::--======--</text>
+<text x="20" y="150" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">---::::--------:::::::::::::===========+++++++++++++==++====------======-::::::::::-=--=---=</text>
+<text x="20" y="168" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">---------------:::::::::::::===========++++++==+=++=========---:--======-::::::::::---==---=</text>
+<text x="20" y="186" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-----------------::::::::::-============+++===============-----:--===-==:::..:::::::--=--=-=</text>
+<text x="20" y="204" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-------------------:::::::-=-===========++================-----::-====--:::.:::::::::------=</text>
+<text x="20" y="222" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">::----------------::::::---==============+===============------::--===--:::::::::..:::---===</text>
+<text x="20" y="240" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-:----------------::::::--=====----=====================--------:---==--:::::::::..::::--===</text>
+<text x="20" y="258" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-:---------------:::::::----=-----======================---::::-::------:::::::::...::----==</text>
+<text x="20" y="276" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">-::::------------:::::::---===-----===========-========---:::::::::-----:::::::::...::::---=</text>
+<text x="20" y="294" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">--:::::--------:::-::::----===----===================---:::::::::::----::::::::.....:::::--=</text>
+<text x="20" y="312" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">=-::::::-------::::::::---====----====+++============---::::..::::::--:::::::::::....:::----</text>
+<text x="20" y="330" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">=--::::::--:::::::::::::--====-----==+++==============--:::.....::::--:::::::::::....::::---</text>
+<text x="20" y="348" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">=---::::::::::::::::::::---==--::--==+++============+==--:::.....:::---::::::::::::::::::---</text>
+<text x="20" y="366" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">==---::::-::-:---:::::::---=--:::---=+++===========+++=--::::....:::::-::::::::::::::::-:---</text>
+<text x="20" y="384" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">==----:::------::::::::::----:------==============++==--:::::.....::::::.::..:::::::::-:----</text>
+<text x="20" y="402" fill="#a8d8e6" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve">===----::--==-------::::-----:------=-=============+==---:::::.....:::::.::.:::::::.:::-----</text>
+<text x="20" y="420" fill="#5cd692" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve"> CPU 5.0% [#-------------------]   MEM 69.4% [##############------]   LOAD 1.30/1.98        </text>
+<text x="20" y="438" fill="#58c4dd" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve"> NET 53.8 Mb/s [#######-------------]  HIST [     *#*****##@@@#+=:.  ]  MODE:DEMO           </text>
+<text x="20" y="456" fill="#76869c" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" xml:space="preserve"> Ready — press ? for help  |  [1-4] tabs  [m] mode  [n] seed  [t] theme  [?] help  [q] qui</text>
+</svg>
